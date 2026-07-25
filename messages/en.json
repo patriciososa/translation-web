@@ -1,0 +1,1309 @@
+{
+  "metadata": {
+    "title": "{companyName} | Certified Translation, Transcription & Subtitling",
+    "description": "Professional translation between Spanish, English, French, German, Italian, Portuguese, and Chinese: certified, legal, medical, and technical translations, plus transcription and subtitling. For businesses and individuals, with fast turnaround and full confidentiality."
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "copyright": "© {year} {companyName}. All rights reserved."
+  },
+  "header": {
+    "nav": {
+      "services": "Services",
+      "industries": "Industries",
+      "languages": "Languages",
+      "about": "About us",
+      "process": "How we work",
+      "faq": "FAQ",
+      "contact": "Contact us",
+      "careers": "Work with us"
+    },
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageSwitcher": "Site language"
+  },
+  "hero": {
+    "headline": "Professional translation you can trust",
+    "subtext": "Professional translation in Spanish, English, French, German, Italian, Portuguese, and Chinese. Transcription and Subtitling. Fast delivery and confidentiality."
+  },
+  "services": {
+    "title": "Translation, transcription, and subtitling services",
+    "description": "Your project goes straight to a specialist.",
+    "whatWeTranslate": "What do we translate?",
+    "whatWeWorkWith": "What do we work with?",
+    "whoRequests": "Who requests it?",
+    "whySpecialistsMatter": "Why do specialists matter?",
+    "items": {
+      "certified": {
+        "title": "Certified Translation",
+        "description": "Translations signed by registered public translators, accepted by immigration offices, courts, universities, and public institutions.",
+        "documents": [
+          "Passports and birth certificates",
+          "Marriage certificates",
+          "Diplomas and university degrees",
+          "Criminal record checks and immigration documents",
+          "Documents for Italian or Spanish citizenship"
+        ],
+        "customers": "People applying for citizenship, a visa, or degree recognition, international students, HR teams, and law firms.",
+        "whySpecialists": "Every seal, stamp, and annotation must be reproduced completely and precisely. Whether you need a passport, a diploma, a university degree, or a birth certificate translated, our public translators know the exact format each authority requires."
+      },
+      "legal": {
+        "title": "Legal Translation",
+        "description": "Documents translated with precise terminology and legal equivalence between systems.",
+        "documents": [
+          "Contracts",
+          "agreements",
+          "court documents and compliance documentation"
+        ],
+        "customers": "Law firms, in-house counsel, notaries, and government bodies.",
+        "whySpecialists": "One imprecise clause can shift liability or void an agreement. Legal translators preserve the exact force of the source text within the target legal system."
+      },
+      "medical": {
+        "title": "Medical Translation",
+        "description": "Two languages, two healthcare systems — only one way to read it right.",
+        "documents": [
+          "Clinical study protocols",
+          "patient documentation",
+          "medical reports",
+          "pharmaceutical dossiers"
+        ],
+        "customers": "Hospitals, clinics, research organizations, and pharmaceutical companies.",
+        "whySpecialists": "Patient safety depends on unambiguous language. Our medical translators work with clinical and regulatory terminology every day."
+      },
+      "technical": {
+        "title": "Technical Translation",
+        "description": "We build a glossary and translation memory for each client, so the same term is always translated the same way.",
+        "documents": [
+          "User and technical manuals",
+          "safety documentation",
+          "engineering specifications",
+          "operational procedures"
+        ],
+        "customers": "Manufacturers, engineering firms, and mining and energy companies.",
+        "whySpecialists": "A mistranslated tolerance or warning label is a safety risk. Technical translators keep units, terminology, and procedures exact from source to target."
+      },
+      "business": {
+        "title": "Business & Financial Translation",
+        "description": "Financial disclosure language is regulated. Our translators keep figures and terms in every language."
+      },
+      "localization": {
+        "title": "Website & Software Translation",
+        "description": "Adapted to your target language and market."
+      },
+      "transcription": {
+        "title": "Transcription & Subtitling",
+        "description": "Subtitling isn’t translation. It’s fitting, timing and keeping every word that matters.",
+        "documents": [
+          "Interviews and focus groups",
+          "lectures, webinars, and online courses",
+          "meetings, hearings, and depositions",
+          "videos for YouTube and social media"
+        ],
+        "customers": "Production companies, marketing and training teams, researchers, and law firms.",
+        "whySpecialists": "Accents, crosstalk, and background noise decide how long an hour of audio really takes. Subtitles have to be cut into readable lines and timed to the picture."
+      }
+    }
+  },
+  "industries": {
+    "title": "What do we translate?",
+    "description": "We assign every project to a translator with real experience in the field.",
+    "items": {
+      "medical": {
+        "name": "Medicine",
+        "documents": [
+          "Clinical studies",
+          "Patient documentation",
+          "Medical reports",
+          "Pharmaceutical documentation"
+        ]
+      },
+      "legal": {
+        "name": "Law",
+        "documents": [
+          "Agreements",
+          "Court documents",
+          "Certificates",
+          "Compliance documentation"
+        ]
+      },
+      "it": {
+        "name": "Information Technology",
+        "documents": [
+          "Software and applications",
+          "User interfaces",
+          "APIs and technical documentation",
+          "Product documentation"
+        ]
+      },
+      "mining": {
+        "name": "Mining",
+        "documents": [
+          "Safety documentation",
+          "Environmental reports",
+          "Technical manuals",
+          "Operational procedures"
+        ]
+      },
+      "engineering": {
+        "name": "Engineering"
+      },
+      "manufacturing": {
+        "name": "Manufacturing"
+      },
+      "finance": {
+        "name": "Finance"
+      },
+      "education": {
+        "name": "Education"
+      },
+      "marketing": {
+        "name": "Marketing"
+      },
+      "energy": {
+        "name": "Energy"
+      }
+    }
+  },
+  "languages": {
+    "title": "Our language pairs",
+    "names": {
+      "en": "English",
+      "es": "Spanish",
+      "fr": "French",
+      "de": "German",
+      "it": "Italian",
+      "pt": "Portuguese",
+      "zh": "Chinese"
+    },
+    "join": "and",
+    "pairService": "{pair} translation",
+    "preservation": {
+      "meaning": {
+        "title": "Meaning",
+        "text": "Nothing added, nothing lost, nothing assumed."
+      },
+      "tone": {
+        "title": "Tone",
+        "text": "Formal stays formal; persuasive stays persuasive."
+      },
+      "context": {
+        "title": "Context",
+        "text": "Terminology chosen for each field and audience."
+      },
+      "nuance": {
+        "title": "Cultural nuance",
+        "text": "Idioms and references adapted, not transposed."
+      }
+    }
+  },
+  "about": {
+    "title": "Why do people choose us?",
+    "lead": "We’re a professional translation company. Every project is assigned to a specialist. Then, every project is revised by a proofreader. We use modern translation technology that keeps terminology consistent.",
+    "confidentiality": "We’ll sign a non-disclosure agreement before you share any sensitive material.",
+    "features": {
+      "native": {
+        "title": "Native translators"
+      },
+      "certified": {
+        "title": "Accredited translators"
+      },
+      "specialists": {
+        "title": "A specialist for every sector"
+      },
+      "fast": {
+        "title": "Fast delivery"
+      },
+      "pricing": {
+        "title": "Competitive rates"
+      },
+      "quality": {
+        "title": "Quality assurance"
+      }
+    }
+  },
+  "process": {
+    "title": "From first contact to delivery in just four steps",
+    "steps": {
+      "chat": {
+        "title": "Request your quote",
+        "text": "Open the chat assistant, tell us about your project, and upload your files."
+      },
+      "quote": {
+        "title": "Receive your quote",
+        "text": "We’ll get back to you as soon as possible with a fixed price and a guaranteed delivery date."
+      },
+      "translate": {
+        "title": "Translation",
+        "text": "A professional translates your documents."
+      },
+      "deliver": {
+        "title": "Quality review and delivery",
+        "text": "A second professional reviews every page before we deliver it."
+      }
+    }
+  },
+  "updates": {
+    "title": "Track your project from start to finish",
+    "description": "Once you accept the quote, your project begins. The system automatically sends you an email at each phase with an updated timeline and the scheduled delivery date.",
+    "milestones": {
+      "coordination": "Initial coordination",
+      "assignment": "A translator is assigned",
+      "translation": "Translation",
+      "review": "Proofreading",
+      "qa": "Quality assurance (QA)",
+      "delivery": "Delivery"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "description": "Got another question? Just ask us in the chat.",
+    "items": {
+      "cost": {
+        "question": "How much does a translation cost?",
+        "answer": "It depends on the word count, the language pair, the subject area, and the deadline. Each project is quoted differently: documents by word, certificates by page, transcription and subtitling by minute of audio or video."
+      },
+      "turnaround": {
+        "question": "How long does it take?",
+        "answer": "Ten pages usually takes 24 to 48 hours. For bigger projects, we send you a delivery schedule along with the quote."
+      },
+      "confidentiality": {
+        "question": "How do you keep my documents confidential?",
+        "answer": "Files are transferred over encrypted connections and access is limited to the professionals assigned to your project."
+      },
+      "payment": {
+        "question": "What payment methods do you accept?",
+        "answer": "Argentina: transfer to Mercado Pago or to a Banco Santander Argentina account.\nChile: transfer to a Banco de Chile or Banco Santander Chile account.\nPeru: Plin or transfer to a Banco Interbank account.\nAll countries: crypto (wallet transfer or Binance Pay)."
+      },
+      "revisions": {
+        "question": "Can I ask for changes after delivery?",
+        "answer": "Of course — just get in touch and we’ll make the changes."
+      },
+      "rush": {
+        "question": "Do you offer expedited translation services?",
+        "answer": "Let us know your deadline in your quote request, we will confirm availability immediately."
+      },
+      "legalization": {
+        "question": "Does the translation come legalized?",
+        "answer": "No. Legalization and the apostille are personal procedures for the document holder. We deliver the translation signed and ready for that step, which depends on the country.\nArgentina: a registered public translator (traductor público matriculado) signs it; you have the signature legalized at the Colegio de Traductores and, if the destination requires it, apostilled.\nPeru: a sworn public translator (traductor público juramentado) or a certified member translator (traductor colegiado certificado) signs it; you have the signature legalized or apostilled at the Ministry of Foreign Affairs.\nChile: there is no public translator figure, so a professional translator signs it. If the receiving institution requires the official translation from the Ministry of Foreign Affairs, we obtain it for you.\nBefore translating: if the original document needs legalization or an apostille, that step comes first."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact us",
+    "cta": "Get your quote from a specialist",
+    "ctaNote": "Get a free quote",
+    "emailLine": "Or write to us at <link>{email}</link>."
+  },
+  "careers": {
+    "metaTitle": "Work with us — translator applications | {companyName}",
+    "metaDescription": "We are always looking for professional translators. Send your CV to jobs@translations.bluelab.ar with your language pairs, specialties, and rates.",
+    "title": "Work with us",
+    "lead": "We are a professional translation team. Every project is assigned to a specialist in the relevant field.",
+    "profile": {
+      "title": "Who are we looking for?",
+      "items": [
+        "Translators who work exclusively into their native language.",
+        "Translators with a university degree in translation.",
+        "Translators with at least three years of professional experience."
+      ]
+    },
+    "offer": {
+      "title": "What do we offer?",
+      "items": [
+        "Rates set out in writing before the project starts, payment on the agreed date.",
+        "Remote and flexible work."
+      ]
+    },
+    "apply": {
+      "title": "How to apply?",
+      "intro": "Send your CV to <link>{email}</link>. Please include the following information:",
+      "items": [
+        "Your language pairs.",
+        "Your areas of specialization.",
+        "Years of experience, certification or professional accreditation.",
+        "Your rates (per word or per hour) and your usual daily output.",
+        "Your availability."
+      ]
+    }
+  },
+  "landing": {
+    "backToServices": "See all translation services",
+    "certified": {
+      "metaTitle": "Certified Translation of Official Documents | {companyName}",
+      "metaDescription": "Public translation of passports, birth certificates, diplomas, and university degrees, signed and stamped by a registered public translator and ready to be legalized. Delivered from 24 hours.",
+      "headline": "Certified translation of official documents"
+    },
+    "legal": {
+      "metaTitle": "Professional Legal Translation | {companyName}",
+      "metaDescription": "Legal translation of contracts, powers of attorney, court documents, and compliance material by translators trained in law. Full confidentiality.",
+      "headline": "Professional legal translation"
+    },
+    "technical": {
+      "metaTitle": "Specialized Technical Translation | {companyName}",
+      "metaDescription": "Technical translation of manuals, engineering specifications, and safety documentation by translators who understand the technology. Fixed quote via chat.",
+      "headline": "Specialized technical translation"
+    },
+    "medical": {
+      "metaTitle": "Professional Medical Translation | {companyName}",
+      "metaDescription": "Medical translation of reports, clinical study protocols, and pharmaceutical documentation by linguists with health-science backgrounds.",
+      "headline": "Professional medical translation"
+    },
+    "transcription": {
+      "metaTitle": "Audio and Video Transcription and Subtitling | {companyName}",
+      "metaDescription": "Transcription of interviews, lectures, and meetings, and subtitling in the original language or translated into another. An .srt file or a video with burned-in subtitles. Fixed quote through the chat.",
+      "headline": "Professional transcription and subtitling"
+    }
+  },
+  "footer": {
+    "location": "We are based in Argentina, Chile and Peru, we work with clients across the globe.",
+    "navigation": "Navigation",
+    "services": "Services",
+    "industries": "Industries",
+    "languages": "Languages",
+    "followUs": "Follow us"
+  },
+  "legal": {
+    "backToHome": "Back to home"
+  },
+  "assistant": {
+    "dialogLabel": "Quote assistant",
+    "open": "Get your quote from a specialist",
+    "minimize": "Minimize the quote assistant",
+    "title": "Quote assistant",
+    "subtitle": "{companyName}",
+    "minimizeChat": "Minimize chat",
+    "connecting": "Connecting...",
+    "uploading": "Uploading {fileName}… {percent}%",
+    "ended": "This conversation has ended. Refresh the page to start a new one.",
+    "closedByOperator": "Our team has closed this conversation. Thank you for contacting us! Refresh the page to start a new one.",
+    "status": {
+      "connecting": "Connecting...",
+      "connected": "Connected",
+      "reconnecting": "Reconnecting...",
+      "disconnected": "Disconnected"
+    }
+  },
+  "chat": {
+    "conversation": "Conversation",
+    "you": "You",
+    "specialist": "Specialist",
+    "typing": "The specialist is typing...",
+    "newMessages": "{count, plural, =1 {1 new message} other {# new messages}}",
+    "messageLabel": "Message",
+    "placeholder": "Type your message...",
+    "sendMessage": "Send message",
+    "attach": "Attach a document",
+    "whatsappLink": "using this link",
+    "dismissError": "Dismiss error"
+  },
+  "errors": {
+    "unsupported-type": "This file type is not supported. Please share a document (PDF, Word, ODT, TXT, RTF), a photo of it (JPG, PNG) or a recording (MP3, WAV, M4A, MP4, MOV, WEBM).",
+    "too-large": "This file is too large. The maximum size is {maxSizeMb} MB.",
+    "unsafe-content": "For security, we cannot accept documents with macros or embedded objects. Please save it as a PDF and share it again.",
+    "empty": "This file appears to be empty.",
+    "failed": "Unable to share your file. Please try again.",
+    "network": "Unable to share your file. Please check your connection."
+  },
+  "portal": {
+    "metaTitle": "Translation status",
+    "loading": "Loading your document…",
+    "missingTitle": "Open the link you received",
+    "missingBody": "This page shows the progress of a translation. Open it with the personal link we sent you by email or chat.",
+    "invalidTitle": "This link is invalid or has expired",
+    "invalidBody": "Ask us for a new link and we will send it right away.",
+    "unavailableTitle": "The portal is unavailable",
+    "unavailableBody": "We could not load your document. Try again in a moment.",
+    "retry": "Try again",
+    "viewingAs": "Viewing as {alias} · {role}",
+    "role": {
+      "client": "Client",
+      "translator": "Translator",
+      "reviewer": "Reviewer"
+    },
+    "progressLabel": "Translation progress",
+    "wordsTranslated": "{translated}/{total} words translated",
+    "wordsReviewed": "{percent} reviewed",
+    "percentTranslated": "{percent} translated",
+    "lastUpdated": "Updated {time}",
+    "dueDate": "Delivery date: {date}",
+    "dailyTarget": "Today: {done} / {target} words",
+    "dailyTargetHint": "Words of the original translated today, against today's target to reach the delivery date with 2 days left for the final review",
+    "dailyTargetReached": "Today's target reached",
+    "syncError": "We can't reach the document right now. Showing the version from {time}.",
+    "emptyDocument": "The document has no text yet. The translation appears here as it is delivered.",
+    "hiddenFromClient": "Hidden from the client",
+    "live": "Live",
+    "connecting": "Connecting…",
+    "offline": "Offline",
+    "state": {
+      "translated": "Translated",
+      "reviewed": "Reviewed"
+    },
+    "paragraphLabel": "Paragraph {number}",
+    "markReviewed": "Mark reviewed",
+    "unmarkReviewed": "Unmark reviewed",
+    "correction": {
+      "correct": "Correct",
+      "save": "Save correction",
+      "cancel": "Cancel",
+      "saving": "Saving…",
+      "label": "Correction of paragraph {number}",
+      "hint": "Your text replaces the paragraph in the Google Doc. Then mark it reviewed.",
+      "reload": "This paragraph changed in the Google Doc. Reload the page before correcting it.",
+      "notCorrectable": "This paragraph was not written from a translated segment: correct it in the Google Doc.",
+      "writing": "A new text of this paragraph is being written. Try again in a moment.",
+      "failed": "The correction could not be saved. Try again.",
+      "pending": "Writing the correction to the Google Doc…",
+      "late": "Your correction is saved; the Google Doc does not show it yet. The paragraph will update by itself."
+    },
+    "showOriginal": "Show original",
+    "hideOriginal": "Hide original",
+    "original": "Original",
+    "commentCount": "{count, plural, =0 {No comments} one {# comment} other {# comments}}",
+    "addComment": "Comment",
+    "commentPlaceholder": "Write your comment or correction…",
+    "commentOn": "On “{quote}”",
+    "send": "Save comment",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirmDelete": "Delete this comment?",
+    "confirmDeleteYes": "Yes, delete",
+    "edited": "edited {time}",
+    "textChanged": "Text changed",
+    "textChangedHint": "The commented text is no longer in this paragraph.",
+    "selectWithinParagraph": "A comment must stay within one paragraph. Select text inside a single paragraph.",
+    "commentTooLong": "Comments can be up to {max} characters.",
+    "commentsTitle": "Comments",
+    "noComments": "No comments yet. Select any text in a paragraph to comment on it.",
+    "historyTitle": "History",
+    "noHistory": "No changes yet.",
+    "loadMore": "Load more",
+    "tabComments": "Comments ({count})",
+    "tabHistory": "History",
+    "audit": {
+      "commentCreated": "added a comment",
+      "commentEdited": "edited a comment",
+      "commentDeleted": "deleted a comment",
+      "translatedOn": "marked paragraph {number} translated",
+      "translatedOff": "unmarked paragraph {number} translated",
+      "reviewedOn": "marked paragraph {number} reviewed",
+      "reviewedOff": "unmarked paragraph {number} reviewed",
+      "commentResolved": "marked a comment resolved",
+      "commentReopened": "reopened a comment",
+      "reviewCleared": "cancelled the review of paragraph {number}: the text changed"
+    },
+    "actionFailed": "That didn't work: {message}",
+    "dismiss": "Dismiss",
+    "segmentQueued": "segment {number} is already queued for {task}; it will be processed shortly. Try again once it is done.",
+    "segmentBeingGenerated": "segment {number} is already being generated. Try again once it is done.",
+    "connectionFailed": "the server could not be reached. Check your internet connection and try again in a moment.",
+    "segmentQueuedTask": {
+      "draft": "a new draft",
+      "note": "a revision with a note",
+      "refine": "refinement",
+      "judge": "the judge",
+      "judge-followup": "the judge’s revision"
+    },
+    "resolve": "Mark resolved",
+    "resolveTitle": "Mark as resolved",
+    "resolutionPlaceholder": "Optional: what was done (e.g. “Changed to…”)",
+    "resolved": "Resolved",
+    "resolvedBy": "Resolved by {alias} · {time}",
+    "reopen": "Reopen",
+    "resolvedGroup": "Resolved ({count})",
+    "textChangedSuggest": "The commented text changed. Is it fixed?",
+    "openCount": "{count, plural, =0 {No open comments} one {# open} other {# open}}",
+    "actorSystem": "System",
+    "ai": {
+      "views": "Views",
+      "view": {
+        "document": "Document",
+        "workspace": "Workspace",
+        "source": "Source",
+        "final": "Final PDF"
+      },
+      "finalLoading": "Loading the builds",
+      "finalIntro": "The translation set page by page like the original, in the same text areas and styles, from the accepted segments. Pages not translated yet stay as the original.",
+      "finalBuild": "Build the PDF",
+      "finalRunning": "Building…",
+      "finalNone": "No build yet.",
+      "finalBy": "by {by}",
+      "finalByOperator": "the operator",
+      "finalProgress": "page {done} of {pages}",
+      "finalFailed": "Failed: {reason}",
+      "finalPartial": "partial",
+      "finalFlaggedCount": "{count, plural, one {# page does not fit} other {# pages do not fit}}",
+      "finalDownload": "Download",
+      "finalSummary": "{pages} pages; {tightened} tightened to fit; {kept} with parts kept as the original.",
+      "finalFlagged": "Pages that do not fit",
+      "finalOverflow": "Page {page}: {lines, plural, one {# line too many} other {# lines too many}} — shorten its segments",
+      "finalKept": "Kept as the original",
+      "finalKeptPage": "Page {page}: {reasons}",
+      "finalKeptReason": {
+        "layout-unreadable": "its layout could not be read",
+        "running-head-waiting": "running head waiting for a translation",
+        "no-segment": "not translated: no segment of a confirmed stretch is on these lines",
+        "excluded": "left out of the translation at the source review",
+        "not-accepted": "not translated: a segment on it has no accepted translation",
+        "no-font": "no free font can set this face",
+        "word-wider-than-cell": "a word is wider than the cell",
+        "word-wider-than-line": "a word is wider than the line"
+      },
+      "finalNote": {
+        "index-not-sorted": "Contents and index entries keep the original's order and page numbers; an index is not sorted again in the target language."
+      },
+      "finalFonts": "Fonts",
+      "finalFont": "{original} → {family} ({ratio} % of its width)",
+      "finalFontNone": "{original}: no free font can set it; its text stays as the original",
+      "finalChangedInDoc": "{count, plural, one {# paragraph was changed in the Google Doc after delivery: the PDF has the accepted text.} other {# paragraphs were changed in the Google Doc after delivery: the PDF has the accepted text.}}",
+      "finalRunningHeads": "Running heads to translate",
+      "finalRunningHeadsHint": "These lines repeat at the top or foot of pages and no heading gives their translation. Until they have one they stay as the original.",
+      "finalSaveHeads": "Save",
+      "sourceStatus": {
+        "uploaded": "to prepare",
+        "extracting": "extracting",
+        "review": "to review",
+        "confirmed": "confirmed",
+        "failed": "extraction failed"
+      },
+      "source": "Source",
+      "showSource": "Show source",
+      "hideSource": "Hide source",
+      "sourceOfParagraph": "Source · page {page}",
+      "sourceUnavailable": "The source text could not be loaded.",
+      "level": {
+        "critical": "Critical",
+        "warning": "Warning",
+        "notice": "Notice"
+      },
+      "levelCount": {
+        "critical": "{count} critical",
+        "warning": "{count, plural, one {# warning} other {# warnings}}",
+        "notice": "{count, plural, one {# notice} other {# notices}}"
+      },
+      "flag": {
+        "number": "Number differs",
+        "required-term": "Required term missing",
+        "untranslated": "Left untranslated",
+        "judge-accuracy": "Accuracy (independent judge)",
+        "not-judged": "Not judged",
+        "term-drift": "Term rendered in two ways",
+        "consistency": "Repeated sentence translated differently",
+        "length-omission": "Much shorter than the source",
+        "length-addition": "Much longer than the source",
+        "judge-terminology": "Terminology (independent judge)",
+        "judge-register": "Register (independent judge)",
+        "memory-unused": "Earlier translation not reused",
+        "emphasis-lost": "Emphasis of the original not rendered",
+        "complex-not-reinforced": "Complex, not reinforced",
+        "memory-exact": "From the translation memory",
+        "judge-fluency": "Fluency (independent judge)",
+        "typography": "Typographic error",
+        "judge-fidelity": "Fidelity of form (independent judge)",
+        "judge-correctness": "Correctness (independent judge)",
+        "judge-complex": "Complex according to the judge"
+      },
+      "dismissFlag": "The variation is intended",
+      "cancel": "Cancel",
+      "close": "Close",
+      "before": "Before",
+      "after": "After",
+      "retry": "Try again",
+      "refresh": "Refresh",
+      "loadMore": "Load more",
+      "actorSystem": "system",
+      "judge": "Judge",
+      "stage": {
+        "memory": "Translation memory",
+        "draft": "Draft",
+        "draft-check": "Draft check",
+        "critique": "Critique",
+        "revision": "Revision",
+        "polish": "Polish",
+        "grammar": "Grammar check",
+        "correction": "Correction",
+        "qa": "Checks",
+        "judge": "Independent judge",
+        "translator-edit": "Translator’s edit",
+        "accept": "Accepted",
+        "reject": "Rejected",
+        "regenerate": "Regeneration asked",
+        "mark-complex": "Marked complex",
+        "unmark-complex": "Complex mark removed",
+        "undo": "Acceptance undone",
+        "deliver": "Written to the document",
+        "discard": "Version discarded",
+        "reviewer-edit": "Reviewer's correction",
+        "join": "Paragraphs joined"
+      },
+      "stageRunning": {
+        "memory": "looking up the memory",
+        "draft": "drafting",
+        "draft-check": "checking the draft",
+        "critique": "critique",
+        "revision": "revision",
+        "polish": "polish",
+        "grammar": "grammar check",
+        "correction": "correction",
+        "qa": "checks",
+        "judge": "independent judge",
+        "translator-edit": "editing",
+        "accept": "accepting",
+        "reject": "rejecting",
+        "regenerate": "regenerating",
+        "mark-complex": "marking",
+        "unmark-complex": "unmarking",
+        "undo": "undoing",
+        "deliver": "writing",
+        "discard": "discarding",
+        "reviewer-edit": "correction",
+        "join": "joining paragraphs"
+      },
+      "waitingTurn": "waiting its turn",
+      "engine": {
+        "deepl": "DeepL",
+        "anthropic": "Claude",
+        "google": "Gemini",
+        "memory": "Translation memory",
+        "deterministic": "Automatic checks",
+        "translator": "Translator",
+        "system": "System"
+      },
+      "draftEngine": {
+        "deepl": "DeepL",
+        "anthropic": "Claude",
+        "memory": "translation memory"
+      },
+      "effort": "effort {effort}",
+      "stepStatus": {
+        "ok": "done",
+        "no-changes": "no changes",
+        "failed": "failed",
+        "declined-by-model": "declined by the model",
+        "skipped-budget": "skipped: budget",
+        "retried": "retried"
+      },
+      "severity": {
+        "minor": "minor",
+        "moderate": "moderate",
+        "major": "major",
+        "critical": "critical"
+      },
+      "openFindings": {
+        "summary": "{count, plural, one {# critique remark not applied} other {# critique remarks not applied}}",
+        "predate": "The critique made them before the revision and the polish, which may already have resolved them.",
+        "declined": "Declined by the revision: {reason}",
+        "useAsNote": "Use as a note",
+        "fromJudge": "Raised by the judge on a discarded repair: the wording it quotes is also in this version.",
+        "select": "Select this remark",
+        "useSelected": "{count, plural, =0 {Use selected as a note} one {Use # selected as a note} other {Use # selected as a note}}",
+        "category": {
+          "accuracy": "accuracy",
+          "untranslated": "untranslated text",
+          "nativeVoice": "native voice",
+          "terminology": "terminology",
+          "notes": "notes and adaptation",
+          "grammar": "grammar"
+        }
+      },
+      "criterion": {
+        "accuracy": "Accuracy",
+        "terminology": "Terminology",
+        "register": "Register",
+        "fluency": "Fluency",
+        "fidelity": "Fidelity",
+        "correctness": "Correctness"
+      },
+      "versionLabel": "Version {version}",
+      "historyFailed": "The history could not be loaded.",
+      "loadingHistory": "Loading the history",
+      "noSteps": "Nothing recorded for this segment yet.",
+      "fallbackRan": "Asked of {requested}; answered by the fallback model {served}.",
+      "stepNote": "Note: {note}",
+      "stepCost": "USD {cost}",
+      "stepCostShared": "USD {cost}, share of a request for {count} segments",
+      "judgedComplex": "Judged beyond a reliable machine draft: {reason}",
+      "termsReported": "Terms: {terms}",
+      "findingApplied": "Applied {id}: {issue}",
+      "findingDeclined": "Declined {id}: {reason}",
+      "findingDeclinedOnDecision": "Declined {id}: {reason}. It stands on {decision}, declined in {stage} (v{version}): {decisionReason}",
+      "scoreDrop": "{criterion} {from} → {to}: {why}",
+      "dropWhy": {
+        "followUpOnly": "counted, it quotes wording only the new version has",
+        "revisedOnly": "counted, it quotes wording the new version removed",
+        "unquoted": "counted, it quotes no wording of either version",
+        "shared": "not counted, the quoted wording is in both versions"
+      },
+      "segmentOf": "Segment {number} of {total}",
+      "pageKind": "page {page} · {kind}",
+      "kind": {
+        "heading": "heading",
+        "paragraph": "paragraph",
+        "list-item": "list item",
+        "footnote": "footnote",
+        "table-cell": "table cell",
+        "toc-entry": "contents entry"
+      },
+      "segmentFace": {
+        "italic": "italic",
+        "bold": "bold",
+        "bold-italic": "bold italic"
+      },
+      "originLine": "Draft: {draft} · last stage: {stage}",
+      "status": {
+        "no-proposal": "no proposal",
+        "generating": "generating",
+        "proposed": "proposed",
+        "failed": "failed",
+        "rejected": "rejected",
+        "queued": "accepted, to be written",
+        "waiting": "accepted, waiting",
+        "delivered": "in the document",
+        "in-document": "already in the document",
+        "skipped": "skipped"
+      },
+      "draftReason": "Drafted by Claude: {reason}.",
+      "answersNote": "Answers the note: “{note}”",
+      "answersInstruction": "Answers this instruction: {instruction}",
+      "complexMark": "Complex ({by}): {reason}",
+      "complexBy": {
+        "analysis": "analysis",
+        "draft-check": "draft check",
+        "critique": "critique",
+        "translator": "translator",
+        "judge": "the independent judge"
+      },
+      "reinforced": "reinforced treatment",
+      "notReinforcedCap": "not reinforced (cap reached)",
+      "removeMark": "Remove mark",
+      "updatedSince": "Updated since you saw it: {reason}",
+      "versionReason": {
+        "askedByTranslator": "asked by the translator",
+        "workSession": "work session",
+        "regeneratedReinforced": "regenerated with reinforced treatment",
+        "regeneratedByTranslator": "regenerated by the translator",
+        "revisedWithComment": "revised with a comment",
+        "refinedOnRequest": "refined at the translator's request",
+        "judgedAgain": "judged again",
+        "regeneratedWithNote": "regenerated with the note \"{note}\"",
+        "glossaryChange": "glossary change: {term}",
+        "judgeFollowUp": "revised because the judge found it complex: {reason}",
+        "judgeRepair": "revised on the judge’s scores ({scores})",
+        "wholeDocumentRun": "whole-document run"
+      },
+      "regenerated": "generated again",
+      "gotIt": "Got it",
+      "proposal": "Proposal",
+      "yourEdit": "Your edit",
+      "inDocument": "In the document",
+      "proposalFor": "Translation of segment {number}",
+      "generationFailed": "Generation failed. {reason}.",
+      "generatingBeside": "A new proposal is being generated. Your text stays as it is; the new one will be offered beside it.",
+      "regeneratingDelivered": "A new version is being generated ({stage}). The delivered text stays as it is until you accept the new one.",
+      "regeneratingWaiting": "waiting for its turn",
+      "newerProposal": "A newer proposal is available ({reason}). Your text was not changed.",
+      "newerThanDelivered": "There is a new version ({reason}). The delivered text stays in the document until you accept the new one.",
+      "useNewer": "Use the new proposal",
+      "keepMine": "Keep my text",
+      "keepDelivered": "Keep the delivered text",
+      "suggestionFrom": "Suggested change: {reason}",
+      "suggestionRegenerate": "The old wording is not there word for word, so this would be revised. {instruction}",
+      "applySuggestion": "Apply",
+      "leaveAsIs": "Leave as it is",
+      "notJudged": "Not judged: {reason}.",
+      "judgeAgain": "Ask the judge again",
+      "memoryMatches": "Translation memory",
+      "matchKind": {
+        "exact": "Exact",
+        "fuzzy": "Similar",
+        "structural": "Same structure"
+      },
+      "matchOrigin": "from segment {segment}",
+      "matchReviewed": "reviewed",
+      "insertMatch": "Insert",
+      "commentsOnParagraph": "Comments on its paragraph",
+      "reviseWithComment": "Revise with this comment",
+      "noteLabel": "Note for the regeneration (optional)",
+      "notePlaceholder": "For example: more formal, use “usted”",
+      "regenerate": "Regenerate",
+      "regenerateWithNote": "Revise with the note",
+      "generate": "Generate",
+      "reinforce": "Reinforced",
+      "reinforceHint": "Draft again, then a deeper critique and revision",
+      "refine": "Refine",
+      "writingIn": "Writing to the document in {seconds} s.",
+      "waitingFor": "Waiting for segment {segment}",
+      "undo": "Undo",
+      "inDocumentAt": "In the document, paragraph {paragraph}",
+      "inDocumentUnlinked": "Marked as already in the document",
+      "acceptedBy": "accepted by {alias}, {time}",
+      "acceptNext": "Accept",
+      "replaceInDocument": "Replace in the document",
+      "skip": "Skip",
+      "unskip": "Undo the skip",
+      "history": "History",
+      "moreActions": "More actions",
+      "edit": "Edit",
+      "confirmReplaceTitle": "Replace paragraph {paragraph} in the document?",
+      "consequenceVisible": "The client sees the new text in the document within seconds.",
+      "consequenceEmphasisOnly": "The client will see the formatting change (italics, bold) in the document within seconds; the text does not change.",
+      "consequenceReview": "This paragraph is reviewed: its review will clear.",
+      "highlight": {
+        "glossary": "Glossary: {source} → {target}",
+        "glossaryRequired": "Glossary (required): {source} → {target}",
+        "memory": "Translation memory: {kind}, {score}%",
+        "value": "Checked value: {detail}"
+      },
+      "workspaceUnavailable": "The workspace cannot be opened: {message}",
+      "loadingWorkspace": "Loading the workspace",
+      "languagesMissing": "The source and target languages are not set yet. Set them under Settings before generating.",
+      "nothingToDecide": "Every segment has its decision.",
+      "clientVisible": "Visible to the client",
+      "clientVisibleHint": "Hidden from the client: the client does not see this paragraph in their portal.",
+      "clientHidden": "Hidden from the client",
+      "segments": "Segments",
+      "filterAll": "All",
+      "filterEmpty": "No segment carries a flag of this level.",
+      "deliveryCursor": "next to be written",
+      "updated": "updated",
+      "edited": "edit in progress",
+      "hasSuggestion": "suggestion",
+      "statusLine": "What is happening",
+      "jobKind": {
+        "session": "Session",
+        "run": "Whole-document run"
+      },
+      "jobQueued": "{kind}: about to start",
+      "jobRunning": "{kind}: batch {segments}, {stage}",
+      "jobProgress": "{done} of {total} parts",
+      "jobEnded": "Generation stopped: {status}",
+      "jobStatus": {
+        "cancelled": "cancelled",
+        "failed": "failed",
+        "budget exhausted": "budget exhausted",
+        "deepl quota exceeded": "DeepL quota exceeded",
+        "deepl glossary limit reached": "DeepL glossary limit reached",
+        "deepl not configured": "DeepL not configured",
+        "link revoked": "link revoked"
+      },
+      "sessionIdle": "Nothing is being generated",
+      "stop": "Stop",
+      "readyAhead": "Ready ahead: {count}",
+      "docWriting": "Google Doc: writing {segment} in {seconds} s",
+      "docWaiting": "Google Doc: {count, plural, one {# segment waits} other {# segments wait}} for {segment}",
+      "docWritingNow": "Google Doc: writing {segment}",
+      "writingNow": "Being written to the document.",
+      "docIdle": "Google Doc: all written",
+      "docDisabled": "Google Doc: writing is switched off",
+      "docPaused": "Writing to the document is paused.",
+      "pause": {
+        "unrecognized-tail": "There is text at the end of the document that no segment accounts for. If it is the translation of a pending segment, tell the agency before going on; otherwise, confirm the delivery.",
+        "not-shared": "The document is not shared for writing.",
+        "unavailable": "Google Docs is not answering; it will be tried again."
+      },
+      "confirmDelivery": "Confirm the delivery",
+      "spend": "Spend {spent} of {budget} ({percent} %)",
+      "terminologyButton": "Terminology ({count})",
+      "side": {
+        "activity": "Activity",
+        "terminology": "Terminology",
+        "setup": "Settings",
+        "shortcuts": "Keyboard shortcuts"
+      },
+      "shortcut": {
+        "acceptNext": "Accept and go to the next segment",
+        "nextPrevious": "Next / previous segment",
+        "regenerateWithNote": "Regenerate, with a note",
+        "insertMatch": "Insert a memory match at the cursor",
+        "undoLast": "Undo the last acceptance, before it is written",
+        "showShortcuts": "Show this list (outside a text field)"
+      },
+      "loadingActivity": "Loading the activity",
+      "noActivity": "Nothing has happened yet.",
+      "action": {
+        "source": {
+          "uploaded": "Source uploaded",
+          "extracted": "Source extracted",
+          "extraction-failed": "Extraction failed",
+          "confirmed": "Source confirmed",
+          "replaced": "Source replaced"
+        },
+        "segment": {
+          "edited": "Segment edited",
+          "merged": "Segments merged",
+          "split": "Segment split",
+          "excluded": "Segment excluded",
+          "included": "Segment included again",
+          "flag-cleared": "Flag cleared",
+          "marked-complex": "Marked complex",
+          "unmarked-complex": "Complex mark removed",
+          "marked-in-document": "Marked as already in the document",
+          "skipped": "Skipped",
+          "unskipped": "Skip undone",
+          "linked": "Linked to its paragraph",
+          "unlinked": "Link removed"
+        },
+        "settings": {
+          "changed": "Settings changed"
+        },
+        "budget": {
+          "changed": "Budget changed"
+        },
+        "analysis": {
+          "generated": "Analysis generated",
+          "edited": "Analysis edited"
+        },
+        "glossary": {
+          "changed": "Glossary changed"
+        },
+        "run": {
+          "started": "Generation started",
+          "cancelled": "Generation cancelled",
+          "finished": "Generation finished"
+        },
+        "proposal": {
+          "generated": "Proposal generated",
+          "accepted": "Proposal accepted",
+          "rejected": "Proposal rejected",
+          "regenerated": "Proposal generated again",
+          "judged": "Judged"
+        },
+        "acceptance": {
+          "undone": "Acceptance undone"
+        },
+        "delivery": {
+          "delivered": "Written to the document",
+          "replaced": "Paragraph replaced",
+          "paused": "Writing paused",
+          "resumed": "Writing resumed"
+        },
+        "term": {
+          "suggestion-accepted": "Glossary suggestion accepted",
+          "suggestion-rejected": "Glossary suggestion rejected",
+          "drift-dismissed": "Term variation marked as intended",
+          "propagation-applied": "Glossary change applied"
+        },
+        "consistency": {
+          "dismissed": "Repeated sentence marked as intended"
+        },
+        "memory": {
+          "group-changed": "Memory group changed",
+          "deleted": "Memory deleted"
+        }
+      },
+      "sourceLanguage": "Source language",
+      "targetLanguage": "Target language",
+      "chooseLanguage": "Choose a language",
+      "languageName": {
+        "de": "German",
+        "en": "English",
+        "en-gb": "English (United Kingdom)",
+        "en-us": "English (United States)",
+        "es": "Spanish",
+        "es-419": "Spanish (Latin America)",
+        "fr": "French",
+        "it": "Italian",
+        "nl": "Dutch",
+        "pt": "Portuguese",
+        "pt-br": "Portuguese (Brazil)",
+        "pt-pt": "Portuguese (Portugal)"
+      },
+      "mode": "Mode",
+      "modeName": {
+        "quick": "Quick: draft and check",
+        "normal": "Normal: with document analysis",
+        "refined": "Refined: critique, revision and polish"
+      },
+      "style": "Style",
+      "audience": "Audience",
+      "translatorNotes": "Allow the AI to add explanatory notes in square brackets",
+      "freeRestructuring": "Allow free restructuring of sentences",
+      "settingsApplyLater": "Changes apply to what is generated from now on.",
+      "saveSettings": "Save settings",
+      "analysisTitle": "Document analysis",
+      "analysisRunning": "The analysis is running.",
+      "analysisFailed": "The analysis failed: {reason}",
+      "analysisNone": "No analysis yet.",
+      "analysisSummary": "Content summary",
+      "saveAnalysis": "Save summary",
+      "analyse": "Analyse the document",
+      "analyseAgain": "Analyse again",
+      "complexTitle": "Complex segments ({count})",
+      "loadingTerminology": "Loading the terminology",
+      "driftTitle": "Terms rendered in two ways ({count})",
+      "noDrift": "Every term has one translation.",
+      "variationIntended": "The variation is intended",
+      "suggestionsTitle": "Glossary suggestions ({count})",
+      "noSuggestions": "No suggestion is waiting.",
+      "suggestionFromEdit": "From your edit in segment {segment}: you replaced “{replaced}” with “{by}”.",
+      "suggestionFromDraft": "Reported in the draft of segment {segment}; the source has it in {count, plural, one {# segment} other {# segments}}.",
+      "translationOf": "Translation of “{term}”",
+      "acceptSuggestion": "Accept",
+      "editAndAccept": "Accept as edited",
+      "rejectSuggestion": "Reject",
+      "affectedTitle": "After a glossary change",
+      "regeneratedAfterChange": "{count, plural, one {# proposal was} other {# proposals were}} generated again:",
+      "applyInSegment": "Open the segment to read it and apply it.",
+      "applyAll": "Apply all ({count})",
+      "applyAllTitle": "Apply {count} suggested changes?",
+      "consequenceDeliveredCount": "{count, plural, one {# paragraph} other {# paragraphs}} already in the document will be replaced in place.",
+      "consequenceReviewAll": "The review of each replaced paragraph will clear.",
+      "glossaryTitle": "Glossary ({count})",
+      "glossaryEmpty": "The glossary is empty.",
+      "required": "required",
+      "glossaryOrigin": {
+        "analysis": "from the analysis",
+        "translator": "added by the translator",
+        "operator": "added by the agency",
+        "suggestion": "from a suggestion"
+      },
+      "editEntry": "Edit",
+      "addEntry": "Add an entry",
+      "term": "Term (source)",
+      "translation": "Translation",
+      "requiredHint": "Required: critical flag if the proposal does not use exactly this translation",
+      "glossaryChangeHint": "If you change this term’s translation, pending proposals that do not use it are generated again. For text already accepted you only get a suggestion, and you decide whether to apply it.",
+      "saveEntry": "Save",
+      "removeEntry": "Remove",
+      "sourceMissing": "No source document has been uploaded yet.",
+      "loadingSource": "Loading the source",
+      "extracting": "Extracting the text: {done} of {total} parts ({pages} pages)",
+      "extractionFailed": "The extraction failed: {reason} The agency can run it again.",
+      "sourceConfirmed": "Confirmed by {by}: the source is frozen",
+      "stretches": "Stretches",
+      "emphasisSelection": "Selected words:",
+      "emphasisItalic": "Italic",
+      "emphasisBold": "Bold",
+      "emphasisNone": "No emphasis",
+      "emphasisLost": "{count, plural, one {# emphasis of the original is not rendered} other {# emphases of the original are not rendered}}",
+      "emphasisCount": "{count, plural, one {# emphasis read from the PDF} other {# emphases read from the PDF}}",
+      "emphasisRemove": "Remove",
+      "emphasisWholeSegment": "The whole segment is not marked: its formatting is already kept (a heading stays a heading, for example). Mark only the words that stand out within the text.",
+      "corrections": "{count, plural, one {# word was corrected from the PDF’s own text} other {# words were corrected from the PDF’s own text}} (letters lost at a ligature such as ff or fl). Nothing else is ever changed without you.",
+      "correctionItem": "{from} → {to} ({id})",
+      "stretchPages": "Pages {from}–{to}",
+      "stretchPagesShort": "{single, select, yes {p. {from}} other {pp. {from}–{to}}}",
+      "stretchChipLabel": "{pages}: {state}",
+      "stretchState": {
+        "extracting": "extracting",
+        "review": "to review",
+        "confirmed": "confirmed",
+        "failed": "extraction failed"
+      },
+      "preparedShare": "{pages} of {of} pages prepared",
+      "leftOut": "Pages 1–{pages} left out",
+      "allPrepared": "Every page is prepared.",
+      "nothingPrepared": "The PDF has {pages} pages and none is prepared yet. Choose the first pages to prepare: they are extracted, you review them, and you can translate them while the rest waits.",
+      "nextStretch": "Prepare the next pages",
+      "stretchFrom": "From page",
+      "stretchTo": "to page",
+      "stretchFromFixed": "From page {from}",
+      "stretchLimit": "Up to {max} pages at a time.",
+      "estimate": "See the estimate",
+      "estimateResult": "{pages} pages ({read} read). Estimated cost {cost}; {remaining} of the budget remain.",
+      "estimateResultNoBudget": "{pages} pages ({read} read). Estimated cost {cost}.",
+      "estimateOver": "The estimate is more than what remains of the budget. Ask the operator to raise it, or choose fewer pages.",
+      "startStretch": "Extract these pages",
+      "stretchInReview": "Reviewing pages {from}–{to}",
+      "confirmStretch": "Confirm these pages",
+      "showAllSegments": "Show the confirmed pages too",
+      "preparedEnding": "{count, plural, =0 {No prepared text is left after this segment.} one {The prepared text ends in # segment.} other {The prepared text ends in # segments.}}",
+      "preparedDone": "You reached the end of the prepared pages.",
+      "preparedNext": "Prepare the pages from {from} on",
+      "preparedOpenReview": "Pages {from}–{to} are waiting for your review",
+      "preparedOpenExtracting": "Pages {from}–{to} are being extracted",
+      "preparedOpenFailed": "The extraction of pages {from}–{to} failed",
+      "goToSource": "Go to the original",
+      "sourceInReview": "Review the segmentation, then confirm it",
+      "sourceCounts": "{segments} segments · {words} of {total} words of the original",
+      "skippedItems": "Not extracted: {items}",
+      "skippedItem": "{what} skipped on page {page}",
+      "onlyFlagged": "Only flagged ({count})",
+      "confirmSource": "Confirm the source",
+      "confirmBlocked": "{count, plural, one {# segment is} other {# segments are}} still flagged: check each against the PDF and clear its flag first.",
+      "noFlagged": "No segment is flagged.",
+      "pdfPage": "PDF · page {page} of {pages}",
+      "loadingPdf": "Loading the PDF…",
+      "segmentPage": "{id} · page {page}",
+      "wordCount": "{count, plural, one {# word} other {# words}}",
+      "excluded": "excluded",
+      "sourceFlag": {
+        "ocr": "Read from the image of a scanned page: check it against the PDF",
+        "text-mismatch": "The extraction doesn’t match the PDF’s text",
+        "duplicate": "Repeats the text of another segment, which the PDF has only once: it was excluded; include it again if it is needed."
+      },
+      "notInPdf": "The segment has “{words}”, which the PDF does not have at that place: check whether it is extra or was miscopied.",
+      "replacedInPdf": "The segment has “{segment}” where the PDF has “{pdf}”: correct it if it was miscopied.",
+      "notInSegments": "At this place the PDF has “{text}”, which is not in the segment: check whether it is missing.",
+      "repeats": "Repeats the text of {id}",
+      "saveText": "Save text",
+      "merge": "Merge with next",
+      "mergeHint": "Join this segment and the next one into one",
+      "split": "Split at cursor",
+      "splitHint": "Place the cursor in the text where the segment should be cut",
+      "exclude": "Exclude",
+      "include": "Include",
+      "clearFlag": "Checked: clear the flag",
+      "changeKind": {
+        "coherence": "Coherence",
+        "correctness": "Correctness"
+      },
+      "glossaryConfirm": {
+        "title": "Confirm the glossary before you start",
+        "why": "{count, plural, =0 {The glossary is empty. Its terms apply to every draft of the document: add any you need, or confirm it as it is.} one {The glossary has # term. It applies to every draft of the document: review it before the first batch is generated.} other {The glossary has # terms. They apply to every draft of the document: review them before the first batch is generated.}}",
+        "required": "required",
+        "more": "{count, plural, one {and # more} other {and # more}}",
+        "confirm": "Confirm glossary",
+        "review": "Review in Terminology",
+        "analysisRunning": "The analysis is still running.",
+        "confirmedBy": "Confirmed by {alias}, {date}"
+      },
+      "judgeLabel": "INDEPENDENT JUDGE ({model})",
+      "judgeOpenReasons": "Show the judge’s reasons",
+      "belowThreshold": "below threshold",
+      "glossaryAudit": {
+        "none": "This glossary was not audited by the judge.",
+        "running": "The judge is reviewing the glossary…",
+        "failed": "The judge’s audit failed. {reason}.",
+        "skipped": "The judge did not review the glossary. {reason}.",
+        "clean": "The judge reviewed the glossary and has no doubts.",
+        "doubts": "{count, plural, one {The judge has one doubt about the glossary.} other {The judge has # doubts about the glossary.}}",
+        "doubt": "Judge’s doubt: {concern}",
+        "alternative": "Suggests: “{alternative}”."
+      },
+      "flagDetail": {
+        "untranslated": "left as in the source: \"{text}\"",
+        "numberMissing": "{numbers} is not in the translation",
+        "requiredTerm": "\"{term}\" must be translated as \"{target}\"",
+        "length": "{source} words in the source, {target} in the translation",
+        "memoryUnused": "\"{sentence}\" was translated before as \"{target}\" (segment {segment})",
+        "consistency": "\"{sentence}\" is also translated as \"{target}\" in {segments}",
+        "termDrift": "\"{term}\" is rendered {renderings}",
+        "in": "in",
+        "emphasisLost": "emphasis of the source not rendered: {words}",
+        "complexNotReinforced": "complex, not reinforced: {reason}",
+        "complexByJudge": "complex according to the judge, not reinforced",
+        "beyondMachine": "beyond a reliable machine draft",
+        "memoryExact": "made entirely of exact translation memory matches",
+        "typography": {
+          "openingMark": "question or exclamation without its opening mark",
+          "capitalisedName": "weekday or month capitalised inside a sentence",
+          "spaceBeforeMark": "no space before ; : ? or !",
+          "guillemetSpace": "no space inside « »",
+          "spaceBeforeComma": "space before a comma or full stop",
+          "doubleSpace": "doubled space"
+        }
+      },
+      "effortLevel": {
+        "low": "low",
+        "medium": "medium",
+        "high": "high",
+        "xhigh": "very high",
+        "max": "maximum"
+      },
+      "failureReason": {
+        "invalidOutput": "The model returned an invalid answer",
+        "noProposal": "There was no proposal to work on",
+        "cancelled": "The work was cancelled",
+        "stoppedUnexpectedly": "The work stopped unexpectedly",
+        "sourceReplaced": "This document’s source was replaced",
+        "linkRevoked": "The link that started the session was revoked or expired",
+        "analysisUnfinished": "The analysis did not finish",
+        "notConfigured": "AI translation is not configured",
+        "languagesMissing": "The source and target languages are not set",
+        "auditOff": "The audit is turned off",
+        "glossaryEmpty": "The glossary is empty",
+        "noSourceText": "There is no source text to read",
+        "budgetNext": "The budget is not enough: the next request is estimated at USD {amount}",
+        "budgetNextStage": "The budget is not enough: the next request ({stage}) is estimated at USD {amount}",
+        "budgetAnalysis": "The budget is not enough: the analysis is estimated at USD {amount}",
+        "unknown": "There was a problem the portal does not recognize"
+      },
+      "stepReason": {
+        "judgeUnavailable": "Gemini did not answer: unavailable after several attempts",
+        "judgeQuota": "Gemini’s quota is exhausted",
+        "judgeNotConfigured": "Gemini is not configured",
+        "judgeRejected": "Gemini rejected the request (code {status})",
+        "judgeInvalid": "Gemini returned an invalid answer",
+        "budgetExhausted": "Budget exhausted",
+        "deeplQuota": "DeepL’s quota is exhausted",
+        "declinedByModel": "The model declined to answer",
+        "segmentsMismatch": "The answer did not hold exactly the segments sent",
+        "noText": "No text was produced",
+        "noFindings": "The critique found nothing",
+        "nothingSevere": "No critique finding was severe enough to revise",
+        "correctionFailed": "The correction failed",
+        "errorsLeftOut": "{count, plural, one {# reported error was left out} other {# reported errors were left out}}: the fragment was not in the text, or it was no real correction",
+        "rateLimited": "Too many requests to the model in a row",
+        "connectionFailed": "The connection to the model failed",
+        "apiAnswered": "The model’s service answered with an error (code {status})",
+        "apiRejected": "The model’s service rejected the request (code {status})",
+        "cutOff": "The answer was cut off at the length limit",
+        "notJson": "The answer was not valid JSON",
+        "badStructure": "The answer did not have the expected structure",
+        "fromMemory": "Every sentence has an exact match: assembled from the translation memory",
+        "followUpDiscarded": "The new version scored {score} of 30, below the {previous} of the version it revised: discarded, the previous one stays",
+        "followUpDiscardedAccuracy": "The new version scored {score} on accuracy, below the {previous} of the version it revised: discarded, the previous one stays",
+        "followUpUnchanged": "The repair returned the text of the version it revised: no new version",
+        "discardAccepted": "You accepted the segment while the improved version ran: it was discarded",
+        "discardRejected": "You rejected the segment while the improved version ran: it was discarded",
+        "discardEditing": "You were editing the segment while the improved version ran: it was discarded",
+        "discardReplaced": "A newer improved version replaced it: it was discarded",
+        "discardGone": "The segment no longer exists: the improved version was discarded",
+        "modelUnavailable": "The model was unavailable",
+        "modelRejected": "The model’s service rejected the request",
+        "deeplUnavailable": "DeepL was unavailable",
+        "deeplInvalid": "DeepL returned an invalid answer",
+        "deeplNotConfigured": "DeepL is not configured",
+        "deeplGlossaryLimit": "DeepL’s glossary limit was reached",
+        "deeplRejected": "DeepL rejected the request (code {status})"
+      },
+      "followUp": {
+        "second": "Second pass: {why}.",
+        "why": {
+          "complex": "the judge found the segment complex",
+          "scores": "the judge scored it below 5",
+          "other": "the judge asked for a revision"
+        },
+        "regenerateLater": "You can regenerate it once the improved version is done.",
+        "findingsLater": "You can use the remarks as a note once the improved version is done; it may already resolve them."
+      },
+      "findingText": {
+        "judgeScored": "The judge scored {criterion} {score} of 5: {reason}",
+        "judgeComplex": "The independent judge found this segment beyond a reliable machine draft: {reason}",
+        "noReason": "no reason given",
+        "translatorInstruction": "Your instruction: {note}",
+        "fixJudge": "Resolve what the judge names, if the source and the rules agree.",
+        "fixComplex": "Change only what this reason names, within the fidelity rules; leave every other sentence as it is.",
+        "fixComplexBefore": "Revise the translation so that it handles what makes the segment complex, within the fidelity rules.",
+        "fixInstruction": "Follow the instruction.",
+        "glossaryInstruction": "Glossary change: {forms} is rendered \"{target}\"; use it wherever the term appears and change nothing else.",
+        "suggestionInstruction": "Use \"{target}\" for \"{term}\"."
+      },
+      "versionDiscarded": "discarded",
+      "claim": {
+        "heldBy": "{alias} is working on this segment.",
+        "sentBy": "Sent by {alias}. Only they can change it.",
+        "released": "This segment was released for inactivity, and another translator may take it.",
+        "retake": "Take it back",
+        "myWords": "My words: {words}",
+        "myWordsHint": "Words of the original in the segments you sent",
+        "listSentByMe": "sent by me",
+        "listSentBy": "sent by {alias}",
+        "listHeld": "taken by {alias}",
+        "lockedHint": "Another translator has it"
+      }
+    },
+    "dailyTargetMine": "{mine} mine",
+    "sentBy": "Sent by {alias}",
+    "translatorWords": {
+      "title": "Words per translator",
+      "translator": "Translator",
+      "today": "Today",
+      "total": "Total",
+      "hint": "Words of the original in the segments each translator sent. “Today” counts those that reached the document today."
+    }
+  }
+}
